@@ -2,66 +2,204 @@
 <!DOCTYPE html>
 <html lang="pl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Moje zainteresowania</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f3f0eb;
-            margin: 0;
-            color: #333;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Moje zainteresowania</title>
 
-        header {
-            background-color: #526b61;
-            color: white;
-            text-align: center;
-            padding: 40px;
-        }
+<style>
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
 
-        main {
-            max-width: 850px;
-            margin: 30px auto;
-            padding: 25px;
-            background: white;
-            border-radius: 12px;
-        }
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f8f1f7;
+    color: #38283d;
+}
 
-        h2 {
-            color: #526b61;
-        }
+nav {
+    background: #35213f;
+    padding: 22px;
+    text-align: center;
+}
 
-        footer {
-            text-align: center;
-            padding: 20px;
-        }
-    </style>
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 18px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffc4dc;
+}
+
+header {
+    text-align: center;
+    padding: 85px 20px;
+    color: white;
+    background: linear-gradient(135deg, #70518f, #bd759f, #f3a8b7);
+}
+
+header h1 {
+    font-size: 46px;
+    margin-bottom: 15px;
+}
+
+header p {
+    font-size: 19px;
+}
+
+main {
+    max-width: 1100px;
+    margin: 55px auto;
+    padding: 20px;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.intro h2 {
+    color: #80558f;
+    font-size: 30px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 22px;
+    box-shadow: 0 8px 25px rgba(70, 40, 90, 0.12);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.icon {
+    font-size: 48px;
+}
+
+.card h3 {
+    color: #80558f;
+    font-size: 23px;
+}
+
+.card p {
+    line-height: 1.7;
+}
+
+.about {
+    background: #eee1f1;
+    padding: 35px;
+    border-radius: 22px;
+    margin-top: 40px;
+    text-align: center;
+    line-height: 1.8;
+}
+
+footer {
+    background: #35213f;
+    color: white;
+    text-align: center;
+    padding: 35px;
+    margin-top: 60px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 32px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+}
+</style>
 </head>
+
 <body>
 
-<header>
-    <h1>Moje zainteresowania</h1>
-    <p>Witaj na mojej stronie internetowej!</p>
+<nav>
+    <a href="#start">Strona główna</a>
+    <a href="#pasje">Moje pasje</a>
+    <a href="#o-mnie">O mnie</a>
+</nav>
+
+<header id="start">
+    <h1>Moje zainteresowania ✨</h1>
+    <p>Moje pasje, inspiracje i rzeczy, które sprawiają mi radość.</p>
 </header>
 
 <main>
-    <h2>O mnie</h2>
-    <p>Interesuję się podróżami, poznawaniem nowych miejsc
-    i odkrywaniem ciekawych rzeczy.</p>
 
-    <h2>Moje pasje</h2>
-    <p>W wolnym czasie lubię słuchać muzyki, oglądać filmy
-    i spędzać czas z bliskimi.</p>
+<section class="intro" id="pasje">
+    <h2>Moje pasje i zainteresowania</h2>
+    <p>Oto trzy rzeczy, które szczególnie lubię!</p>
+</section>
 
-    <h2>Moje marzenia</h2>
-    <p>Chciałabym odwiedzić wiele pięknych miejsc
-    i zdobywać nowe doświadczenia.</p>
+<section class="cards">
+
+    <article class="card">
+        <div class="icon">📚</div>
+        <h3>Czytanie książek</h3>
+        <p>
+        Uwielbiam czytać książki, ponieważ pozwalają mi
+        przenieść się do innego świata, rozwijają wyobraźnię
+        i dostarczają wielu emocji. To mój sposób na relaks
+        i spędzanie wolnego czasu.
+        </p>
+    </article>
+
+    <article class="card">
+        <div class="icon">🏐</div>
+        <h3>Siatkówka</h3>
+        <p>
+        Lubię siatkówkę, ponieważ łączy aktywność fizyczną,
+        dobrą zabawę i współpracę z innymi. Sprawia mi
+        przyjemność oglądanie meczów oraz sama gra.
+        </p>
+    </article>
+
+    <article class="card">
+        <div class="icon">💅</div>
+        <h3>Stylizacja paznokci</h3>
+        <p>
+        Interesuję się robieniem paznokci i tworzeniem
+        ciekawych wzorów. Lubię dobierać kolory, poznawać
+        nowe trendy i rozwijać kreatywność poprzez
+        wykonywanie pięknych stylizacji.
+        </p>
+    </article>
+
+</section>
+
+<section class="about" id="o-mnie">
+    <h2>Trochę o mnie 💜</h2>
+    <p>
+    Lubię poznawać nowe rzeczy, rozwijać swoje zainteresowania
+    i spędzać czas z bliskimi. Każdy dzień jest okazją
+    do zdobywania nowych doświadczeń i odkrywania swoich pasji.
+    </p>
+</section>
+
 </main>
 
 <footer>
-    <p>Strona wykonana w ramach egzaminu z informatyki</p>
-    <p>Wymagany znak:  &#127051;</p>
+    <p>Moje zainteresowania – strona internetowa</p>
+    <p>Wykonano w ramach egzaminu z informatyki</p>
+    <p>Wymagany znak: &#127051;</p>
 </footer>
 
 </body>
