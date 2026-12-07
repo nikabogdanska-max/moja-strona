@@ -4,7 +4,6 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Angel Nails | Stylizacja paznokci</title>
 
 <style>
@@ -16,53 +15,46 @@
 body {
     margin: 0;
     font-family: Georgia, "Times New Roman", serif;
-    color: #39332d;
+    color: #443b30;
     background: #fffdf9;
 }
-
-/* NAWIGACJA */
 
 nav {
     display: flex;
     justify-content: center;
-    align-items: center;
     flex-wrap: wrap;
-    gap: 35px;
-    padding: 23px 15px;
-    background: #ffffff;
+    gap: 30px;
+    padding: 22px 15px;
+    background: white;
     border-bottom: 1px solid #e8dcc5;
 }
 
 nav a {
     color: #514638;
     text-decoration: none;
-    font-family: Arial, sans-serif;
-    font-size: 12px;
-    letter-spacing: 2px;
+    font: 12px Arial, sans-serif;
+    letter-spacing: 1.5px;
     text-transform: uppercase;
-    transition: color 0.3s;
 }
 
 nav a:hover {
     color: #b18b50;
 }
 
-/* STRONA GŁÓWNA */
-
 header {
-    min-height: 490px;
+    min-height: 430px;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     text-align: center;
-    padding: 70px 20px;
-    background: linear-gradient(135deg, #fffdf9, #f3eadc);
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #fffdf9, #f1e7d7);
 }
 
 .eyebrow {
     color: #a78650;
-    letter-spacing: 5px;
+    letter-spacing: 4px;
     text-transform: uppercase;
     font: 12px Arial, sans-serif;
 }
@@ -72,11 +64,10 @@ header h1 {
     font-weight: normal;
     letter-spacing: 5px;
     margin: 22px 0;
-    color: #4a4034;
 }
 
 header p {
-    font: 14px Arial, sans-serif;
+    font: 13px Arial, sans-serif;
     letter-spacing: 2px;
     color: #796c5c;
 }
@@ -90,15 +81,14 @@ header p {
 
 .button {
     display: inline-block;
-    margin-top: 25px;
-    padding: 15px 30px;
+    margin-top: 20px;
+    padding: 15px 28px;
     border: 1px solid #b9955d;
     color: #75603e;
     text-decoration: none;
     font: 12px Arial, sans-serif;
     letter-spacing: 2px;
     text-transform: uppercase;
-    transition: 0.3s;
 }
 
 .button:hover {
@@ -106,94 +96,18 @@ header p {
     color: white;
 }
 
-/* GŁÓWNA ZAWARTOŚĆ */
-
 main {
     max-width: 1150px;
     margin: auto;
-    padding: 75px 25px;
+    padding: 65px 22px;
 }
 
 .section-heading {
     text-align: center;
-    margin-bottom: 45px;
+    margin-bottom: 35px;
 }
 
-.section-heading h2 {
-    font-size: 36px;
-    font-weight: normal;
-    color: #514638;
-}
-
-.section-heading p {
-    font: 14px Arial, sans-serif;
-    color: #897d6d;
-    line-height: 1.8;
-}
-
-/* GALERIA */
-
-.gallery {
-    display: flex;
-    justify-content: center;
-    padding: 10px;
-}
-
-.gallery-image {
-    display: block;
-    width: 100%;
-    max-width: 1000px;
-    height: auto;
-    border: 1px solid #e8dcc5;
-    box-shadow: 0 12px 35px rgba(80, 60, 35, 0.12);
-}
-
-/* OFERTA */
-
-.services {
-    margin-top: 85px;
-}
-
-.service-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 22px;
-}
-
-.service {
-    padding: 35px 20px;
-    text-align: center;
-    background: #ffffff;
-    border: 1px solid #e8dcc5;
-    transition: 0.3s;
-}
-
-.service:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 10px 25px rgba(80, 60, 35, 0.08);
-}
-
-.service h3 {
-    font-size: 21px;
-    font-weight: normal;
-    color: #8d7046;
-}
-
-.service p {
-    font: 14px/1.8 Arial, sans-serif;
-    color: #807567;
-}
-
-/* O MNIE */
-
-.about {
-    margin-top: 85px;
-    padding: 55px 35px;
-    text-align: center;
-    background: #f7f1e8;
-    border: 1px solid #e8dcc5;
-}
-
+.section-heading h2,
 .about h2,
 .contact h2 {
     font-size: 34px;
@@ -201,72 +115,128 @@ main {
     color: #514638;
 }
 
-.about p {
-    max-width: 650px;
-    margin: auto;
-    font: 15px/2 Arial, sans-serif;
-    color: #756b5e;
+.section-heading p {
+    font: 14px/1.8 Arial, sans-serif;
+    color: #897d6d;
 }
 
-/* KONTAKT */
+/* GALERIA WIDOCZNA OD RAZU */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 320px;
+    display: block;
+    object-fit: cover;
+    border: 1px solid #e8dcc5;
+    background: #f3eee6;
+}
+
+.services {
+    margin-top: 80px;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.service {
+    padding: 30px 20px;
+    text-align: center;
+    background: white;
+    border: 1px solid #e8dcc5;
+}
+
+.service h3 {
+    color: #8d7046;
+    font-size: 21px;
+    font-weight: normal;
+}
+
+.service p {
+    color: #807567;
+    font: 14px/1.8 Arial, sans-serif;
+}
+
+.about {
+    margin-top: 80px;
+    padding: 50px 30px;
+    text-align: center;
+    background: #f7f1e8;
+    border: 1px solid #e8dcc5;
+}
+
+.about p,
+.contact p {
+    max-width: 680px;
+    margin: 15px auto;
+    color: #756b5e;
+    font: 15px/1.9 Arial, sans-serif;
+}
 
 .contact {
-    margin-top: 85px;
+    margin-top: 80px;
     text-align: center;
+    padding-bottom: 30px;
 }
 
-.contact p {
-    font: 15px/1.8 Arial, sans-serif;
-    color: #756b5e;
+.phone {
+    display: inline-block;
+    margin-top: 15px;
+    color: #987744;
+    font: 24px Georgia, serif;
+    text-decoration: none;
+    letter-spacing: 2px;
 }
 
-/* STOPKA */
+.phone:hover {
+    color: #514638;
+}
 
 footer {
-    padding: 35px 15px;
+    padding: 30px 15px;
     text-align: center;
     background: #514638;
-    color: #fff;
+    color: white;
     font: 12px/2 Arial, sans-serif;
     letter-spacing: 1px;
 }
 
-/* TELEFONY I TABLETY */
-
 @media (max-width: 700px) {
-
     nav {
-        gap: 15px;
-        padding: 18px 10px;
+        gap: 14px;
     }
 
     nav a {
         font-size: 10px;
-        letter-spacing: 1px;
     }
 
     header {
-        min-height: 400px;
+        min-height: 350px;
     }
 
     header h1 {
-        font-size: 43px;
-    }
-
-    header p {
-        font-size: 11px;
+        font-size: 45px;
     }
 
     main {
-        padding: 50px 15px;
+        padding: 45px 15px;
     }
 
     .gallery {
-        padding: 0;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
     }
 
-    .gallery-image {
-        width: 100%;
+    .gallery img {
+        height: 220px;
     }
 
     .service-grid {
@@ -277,7 +247,9 @@ footer {
         padding: 35px 20px;
     }
 
-    .section-heading h2 {
+    .section-heading h2,
+    .about h2,
+    .contact h2 {
         font-size: 29px;
     }
 }
@@ -285,8 +257,6 @@ footer {
 </head>
 
 <body>
-
-<!-- MENU -->
 
 <nav>
     <a href="#start">Strona główna</a>
@@ -296,160 +266,90 @@ footer {
     <a href="#kontakt">Kontakt</a>
 </nav>
 
-<!-- NAGŁÓWEK -->
-
 <header id="start">
-
     <span class="eyebrow">Piękno w każdym detalu</span>
-
     <h1>Angel Nails</h1>
-
     <div class="gold-line"></div>
-
     <p>STYLIZACJA PAZNOKCI • PASJA • ELEGANCJA</p>
-
-    <a class="button" href="#galeria">
-        Zobacz moje prace
-    </a>
-
+    <a class="button" href="#galeria">Zobacz moje prace</a>
 </header>
 
 <main>
 
-<!-- GALERIA -->
-
 <section id="galeria">
-
     <div class="section-heading">
-
         <span class="eyebrow">Moje stylizacje</span>
-
         <h2>Galeria prac</h2>
-
         <div class="gold-line"></div>
-
-        <p>
-            Każda stylizacja to małe dzieło sztuki.
-            Zobacz moje inspiracje i wykonane prace.
-        </p>
-
+        <p>Moje inspiracje i wykonane stylizacje.</p>
     </div>
 
     <div class="gallery">
-
-        <img
-            src="images/angel-gallery.png"
-            alt="Galeria sześciu stylizacji paznokci Angel Nails"
-            class="gallery-image">
-
+        <img src="images/angel.jpeg" alt="Stylizacja paznokci 1">
+        <img src="images/angel2.jpeg" alt="Stylizacja paznokci 2">
+        <img src="images/angel3.jpeg" alt="Stylizacja paznokci 3">
+        <img src="images/angel4.jpeg" alt="Stylizacja paznokci 4">
+        <img src="images/angel5.jpeg" alt="Stylizacja paznokci 5">
+        <img src="images/angel6.jpeg" alt="Stylizacja paznokci 6">
     </div>
-
 </section>
 
-<!-- OFERTA -->
-
 <section class="services" id="oferta">
-
     <div class="section-heading">
-
-        <span class="eyebrow">Moja twórczość</span>
-
-        <h2>Stylizacje</h2>
-
+        <span class="eyebrow">Moja oferta</span>
+        <h2>Press On Nails</h2>
         <div class="gold-line"></div>
-
-        <p>
-            Różne inspiracje, kolory i wyjątkowe zdobienia.
-        </p>
-
+        <p>Piękne paznokcie dopasowane do Twojego stylu.</p>
     </div>
 
     <div class="service-grid">
-
         <article class="service">
-
-            <h3>Klasyczna elegancja</h3>
-
-            <p>
-                Delikatne kolory, subtelne wykończenia
-                i ponadczasowy styl.
-            </p>
-
+            <h3>Gotowe zestawy</h3>
+            <p>Wyjątkowe zestawy Press On, które możesz dopasować do swojego stylu.</p>
         </article>
 
         <article class="service">
-
-            <h3>Brokat i zdobienia</h3>
-
-            <p>
-                Błyszczące akcenty, kryształki
-                i wyjątkowe detale.
-            </p>
-
+            <h3>Personalizacja</h3>
+            <p>Możliwa jest personalizacja zestawów Press On. Możesz wybrać własny styl, kolory i zdobienia.</p>
         </article>
 
         <article class="service">
-
-            <h3>Kreatywne wzory</h3>
-
-            <p>
-                Kolory, kwiaty i oryginalne pomysły
-                na wyjątkowe stylizacje.
-            </p>
-
+            <h3>Indywidualny styl</h3>
+            <p>Delikatne, eleganckie lub bardziej ozdobne stylizacje – wybór należy do Ciebie.</p>
         </article>
-
     </div>
-
 </section>
-
-<!-- O MNIE -->
 
 <section class="about" id="o-mnie">
-
-    <span class="eyebrow">Poznaj mnie</span>
-
+    <span class="eyebrow">Poznaj Angel Nails</span>
     <h2>O mnie</h2>
-
     <div class="gold-line"></div>
-
     <p>
-        Stylizacja paznokci to przestrzeń do wyrażania
-        kreatywności, odkrywania nowych inspiracji
-        i dbania o piękno detali.
-        Zapraszam do obejrzenia moich prac.
+        Angel Nails to miejsce, w którym liczy się kreatywność,
+        estetyka i dbałość o każdy detal. Uwielbiam tworzyć
+        stylizacje paznokci i wyjątkowe zestawy Press On,
+        dopasowane do indywidualnych upodobań.
     </p>
-
 </section>
 
-<!-- KONTAKT -->
-
 <section class="contact" id="kontakt">
-
-    <span class="eyebrow">Bądźmy w kontakcie</span>
-
+    <span class="eyebrow">Masz pytania?</span>
     <h2>Kontakt</h2>
-
     <div class="gold-line"></div>
-
     <p>
-        Dziękuję za odwiedzenie mojej strony!
+        Skontaktuj się ze mną w sprawie zestawów Press On
+        lub personalizacji swojej stylizacji.
     </p>
-
+    <a class="phone" href="tel:+48696977943">696 977 943</a>
+    <p>Angel Nails</p>
 </section>
 
 </main>
 
-<!-- STOPKA -->
-
 <footer>
-
     <p>ANGEL NAILS</p>
-
     <p>Piękno zaczyna się od detali</p>
-
     <p>Wymagany znak: &#127051;</p>
-
 </footer>
 
 </body>
