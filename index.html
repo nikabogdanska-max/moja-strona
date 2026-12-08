@@ -4,7 +4,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Angel Nails | Stylizacja paznokci</title>
+
+<title>Angel Nails | Press On Nails</title>
 
 <style>
 * {
@@ -15,51 +16,62 @@
 body {
     margin: 0;
     font-family: Georgia, "Times New Roman", serif;
-    color: #443b30;
-    background: #fffdf9;
+    color: #514638;
+    background: #ffffff;
 }
+
+/* NAWIGACJA */
 
 nav {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
     gap: 30px;
-    padding: 22px 15px;
-    background: white;
-    border-bottom: 1px solid #e8dcc5;
+    padding: 23px 15px;
+    background: #ffffff;
+    border-bottom: 2px solid #d6b675;
 }
 
 nav a {
-    color: #514638;
+    color: #987744;
     text-decoration: none;
     font: 12px Arial, sans-serif;
     letter-spacing: 1.5px;
     text-transform: uppercase;
+    transition: color 0.3s;
 }
 
 nav a:hover {
-    color: #b18b50;
+    color: #c6a15b;
 }
 
+/* NAGŁÓWEK */
+
 header {
-    min-height: 430px;
+    min-height: 460px;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     text-align: center;
     padding: 60px 20px;
-    background: linear-gradient(135deg, #fffdf9, #f1e7d7);
+    background: linear-gradient(
+        135deg,
+        #ffffff,
+        #fffdf8,
+        #f3e5c7
+    );
 }
 
 .eyebrow {
-    color: #a78650;
+    color: #b18b50;
     letter-spacing: 4px;
     text-transform: uppercase;
     font: 12px Arial, sans-serif;
 }
 
 header h1 {
+    color: #a78343;
     font-size: clamp(48px, 8vw, 82px);
     font-weight: normal;
     letter-spacing: 5px;
@@ -73,9 +85,14 @@ header p {
 }
 
 .gold-line {
-    width: 65px;
-    height: 1px;
-    background: #b9955d;
+    width: 75px;
+    height: 2px;
+    background: linear-gradient(
+        to right,
+        #c6a15b,
+        #f0dfb2,
+        #c6a15b
+    );
     margin: 18px auto;
 }
 
@@ -83,18 +100,22 @@ header p {
     display: inline-block;
     margin-top: 20px;
     padding: 15px 28px;
-    border: 1px solid #b9955d;
-    color: #75603e;
+    border: 1px solid #c6a15b;
+    color: #987744;
+    background: #ffffff;
     text-decoration: none;
     font: 12px Arial, sans-serif;
     letter-spacing: 2px;
     text-transform: uppercase;
+    transition: 0.3s;
 }
 
 .button:hover {
-    background: #b9955d;
-    color: white;
+    background: #c6a15b;
+    color: #ffffff;
 }
+
+/* GŁÓWNA CZĘŚĆ STRONY */
 
 main {
     max-width: 1150px;
@@ -112,7 +133,7 @@ main {
 .contact h2 {
     font-size: 34px;
     font-weight: normal;
-    color: #514638;
+    color: #a78343;
 }
 
 .section-heading p {
@@ -120,7 +141,7 @@ main {
     color: #897d6d;
 }
 
-/* GALERIA WIDOCZNA OD RAZU */
+/* GALERIA ZDJĘĆ */
 
 .gallery {
     display: grid;
@@ -133,12 +154,19 @@ main {
     height: 320px;
     display: block;
     object-fit: cover;
-    border: 1px solid #e8dcc5;
-    background: #f3eee6;
+    border: 1px solid #d6b675;
+    background: #ffffff;
+    transition: transform 0.3s;
 }
 
+.gallery img:hover {
+    transform: scale(1.02);
+}
+
+/* OFERTA */
+
 .services {
-    margin-top: 80px;
+    margin-top: 85px;
 }
 
 .service-grid {
@@ -148,14 +176,20 @@ main {
 }
 
 .service {
-    padding: 30px 20px;
+    padding: 32px 22px;
     text-align: center;
-    background: white;
-    border: 1px solid #e8dcc5;
+    background: #ffffff;
+    border: 1px solid #d6b675;
+    transition: 0.3s;
+}
+
+.service:hover {
+    box-shadow: 0 8px 25px rgba(180, 145, 80, 0.15);
+    transform: translateY(-4px);
 }
 
 .service h3 {
-    color: #8d7046;
+    color: #a78343;
     font-size: 21px;
     font-weight: normal;
 }
@@ -165,12 +199,26 @@ main {
     font: 14px/1.8 Arial, sans-serif;
 }
 
+.service .price {
+    margin-top: 22px;
+    color: #a78343;
+    font: bold 21px Georgia, serif;
+}
+
+.service .price-note {
+    font-size: 12px;
+    color: #998b78;
+    margin-top: 5px;
+}
+
+/* O MNIE */
+
 .about {
-    margin-top: 80px;
-    padding: 50px 30px;
+    margin-top: 85px;
+    padding: 55px 30px;
     text-align: center;
-    background: #f7f1e8;
-    border: 1px solid #e8dcc5;
+    background: #fffdf8;
+    border: 1px solid #d6b675;
 }
 
 .about p,
@@ -181,37 +229,49 @@ main {
     font: 15px/1.9 Arial, sans-serif;
 }
 
+/* KONTAKT */
+
 .contact {
-    margin-top: 80px;
+    margin-top: 85px;
     text-align: center;
-    padding-bottom: 30px;
+    padding-bottom: 35px;
 }
 
 .phone {
     display: inline-block;
     margin-top: 15px;
-    color: #987744;
-    font: 24px Georgia, serif;
+    color: #a78343;
+    font: 25px Georgia, serif;
     text-decoration: none;
     letter-spacing: 2px;
+    transition: color 0.3s;
 }
 
 .phone:hover {
-    color: #514638;
+    color: #c6a15b;
 }
 
+/* STOPKA */
+
 footer {
-    padding: 30px 15px;
+    padding: 32px 15px;
     text-align: center;
-    background: #514638;
-    color: white;
+    background: #a78343;
+    color: #ffffff;
     font: 12px/2 Arial, sans-serif;
     letter-spacing: 1px;
 }
 
+footer p {
+    margin: 5px;
+}
+
+/* WERSJA MOBILNA */
+
 @media (max-width: 700px) {
     nav {
         gap: 14px;
+        padding: 18px 10px;
     }
 
     nav a {
@@ -252,11 +312,17 @@ footer {
     .contact h2 {
         font-size: 29px;
     }
+
+    .phone {
+        font-size: 22px;
+    }
 }
 </style>
 </head>
 
 <body>
+
+<!-- MENU -->
 
 <nav>
     <a href="#start">Strona główna</a>
@@ -266,92 +332,185 @@ footer {
     <a href="#kontakt">Kontakt</a>
 </nav>
 
+<!-- STRONA GŁÓWNA -->
+
 <header id="start">
     <span class="eyebrow">Piękno w każdym detalu</span>
+
     <h1>Angel Nails</h1>
+
     <div class="gold-line"></div>
+
     <p>STYLIZACJA PAZNOKCI • PASJA • ELEGANCJA</p>
-    <a class="button" href="#galeria">Zobacz moje prace</a>
+
+    <a class="button" href="#galeria">
+        Zobacz moje prace
+    </a>
 </header>
 
 <main>
 
+<!-- GALERIA -->
+
 <section id="galeria">
+
     <div class="section-heading">
         <span class="eyebrow">Moje stylizacje</span>
+
         <h2>Galeria prac</h2>
+
         <div class="gold-line"></div>
+
         <p>Moje inspiracje i wykonane stylizacje.</p>
     </div>
 
-<div class="gallery">
-    <img src="images/angel-1.jpg" alt="Biała stylizacja paznokci">
-    <img src="images/angel-2.jpg" alt="Różowa stylizacja z brokatem">
-    <img src="images/angel-3.jpg" alt="Różowe paznokcie z ozdobami">
-    <img src="images/angel-4.jpg" alt="Różowa stylizacja z brokatem">
-    <img src="images/angel-5.jpg" alt="Paznokcie z czerwonymi kwiatami">
-    <img src="images/angel-6.jpg" alt="Zestaw Press On z kwiatowymi zdobieniami">
-</div>
+    <div class="gallery">
 
-   
+        <img src="images/angel-1.jpg"
+             alt="Biała stylizacja paznokci">
+
+        <img src="images/angel-2.jpg"
+             alt="Różowa stylizacja z brokatem">
+
+        <img src="images/angel-3.jpg"
+             alt="Różowe paznokcie z ozdobami">
+
+        <img src="images/angel-4.jpg"
+             alt="Różowa stylizacja z brokatem">
+
+        <img src="images/angel-5.jpg"
+             alt="Paznokcie z czerwonymi kwiatami">
+
+        <img src="images/angel-6.jpg"
+             alt="Zestaw Press On z kwiatowymi zdobieniami">
+
+    </div>
+
 </section>
 
+<!-- OFERTA I CENY -->
+
 <section class="services" id="oferta">
+
     <div class="section-heading">
+
         <span class="eyebrow">Moja oferta</span>
+
         <h2>Press On Nails</h2>
+
         <div class="gold-line"></div>
+
         <p>Piękne paznokcie dopasowane do Twojego stylu.</p>
+
     </div>
 
     <div class="service-grid">
+
         <article class="service">
+
             <h3>Gotowe zestawy</h3>
-            <p>Wyjątkowe zestawy Press On, które możesz dopasować do swojego stylu.</p>
+
+            <p>
+                Wyjątkowe zestawy Press On, które możesz
+                dopasować do swojego stylu.
+            </p>
+
+            <p class="price">20–50 zł</p>
+
         </article>
 
         <article class="service">
+
             <h3>Personalizacja</h3>
-            <p>Możliwa jest personalizacja zestawów Press On. Możesz wybrać własny styl, kolory i zdobienia.</p>
+
+            <p>
+                Możliwa jest personalizacja zestawów Press On.
+                Możesz wybrać własny styl, kolory i zdobienia.
+            </p>
+
+            <p class="price">50–150 zł</p>
+
+            <p class="price-note">
+                Cena zależy od stylu i dodatków.
+            </p>
+
         </article>
 
         <article class="service">
+
             <h3>Indywidualny styl</h3>
-            <p>Delikatne, eleganckie lub bardziej ozdobne stylizacje – wybór należy do Ciebie.</p>
+
+            <p>
+                Delikatne, eleganckie lub bardziej ozdobne
+                stylizacje – wybór należy do Ciebie.
+            </p>
+
+            <p class="price">30–60 zł</p>
+
+            <p class="price-note">
+                Cena zależy od dodatków i wzorów.
+            </p>
+
         </article>
+
     </div>
+
 </section>
 
+<!-- O MNIE -->
+
 <section class="about" id="o-mnie">
+
     <span class="eyebrow">Poznaj Angel Nails</span>
+
     <h2>O mnie</h2>
+
     <div class="gold-line"></div>
+
     <p>
         Angel Nails to miejsce, w którym liczy się kreatywność,
         estetyka i dbałość o każdy detal. Uwielbiam tworzyć
         stylizacje paznokci i wyjątkowe zestawy Press On,
         dopasowane do indywidualnych upodobań.
     </p>
+
 </section>
 
+<!-- KONTAKT -->
+
 <section class="contact" id="kontakt">
+
     <span class="eyebrow">Masz pytania?</span>
+
     <h2>Kontakt</h2>
+
     <div class="gold-line"></div>
+
     <p>
         Skontaktuj się ze mną w sprawie zestawów Press On
         lub personalizacji swojej stylizacji.
     </p>
-    <a class="phone" href="tel:+48696977943">696 977 943</a>
+
+    <a class="phone" href="tel:+48696977943">
+        696 977 943
+    </a>
+
     <p>Angel Nails</p>
+
 </section>
 
 </main>
 
+<!-- STOPKA -->
+
 <footer>
+
     <p>ANGEL NAILS</p>
+
     <p>Piękno zaczyna się od detali</p>
+
     <p>Wymagany znak: &#127051;</p>
+
 </footer>
 
 </body>
